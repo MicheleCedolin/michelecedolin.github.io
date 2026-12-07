@@ -68,19 +68,20 @@ figcaption b{font:700 .68rem/1 var(--sans);letter-spacing:.12em;text-transform:u
 .lead .byline{margin:14px 0 8px;font:700 .72rem/1.2 var(--sans);letter-spacing:.14em;text-transform:uppercase}
 .story{column-count:2;column-gap:28px;column-rule:1px solid var(--faint);text-align:justify;hyphens:auto;-webkit-hyphens:auto}
 .story p{margin:0 0 .8em}
+.story p:last-child{margin-bottom:0}
 .story p:first-child::first-letter{float:left;font:700 3.3rem/.82 var(--display);padding:5px 8px 0 0}
 .more{font:700 .74rem/1 var(--sans);letter-spacing:.14em;text-transform:uppercase}
 
-.rail{display:flex;flex-direction:column;gap:22px}
-.box{border-top:3px solid var(--ink);padding-top:8px}
-.box h3{margin:0 0 8px;font:800 .8rem/1.2 var(--sans);letter-spacing:.16em;text-transform:uppercase}
+.rail{display:flex;flex-direction:column;justify-content:space-between;gap:12px}
+.box{border-top:3px solid var(--ink);padding-top:6px}
+.box h3{margin:0 0 5px;font:800 .8rem/1.2 var(--sans);letter-spacing:.16em;text-transform:uppercase}
 .index{list-style:none;margin:0;padding:0}
-.index li{display:flex;align-items:baseline;gap:6px;padding:5px 0;border-bottom:1px dotted var(--soft)}
+.index li{display:flex;align-items:baseline;gap:6px;padding:3px 0;border-bottom:1px dotted var(--soft)}
 .index li:last-child{border-bottom:0}
 .index .lbl{font-weight:700}.index .dots{flex:1}.index .ds{font-size:.86rem;color:var(--soft);text-align:right}
-.interests{margin:0;padding:0;list-style:none;font:italic 1.1rem/1.5 var(--text)}
+.interests{margin:0;padding:0;list-style:none;font:italic 1.08rem/1.32 var(--text)}
 .interests li::before{content:"\2766\00a0";color:var(--accent);font-style:normal}
-.find a{display:block;padding:6px 0;border-bottom:1px dotted var(--soft);text-decoration:none;font-weight:700}
+.find a{display:block;padding:3px 0;border-bottom:1px dotted var(--soft);text-decoration:none;font-weight:700}
 .find a:last-child{border-bottom:0}.find a span{float:right;font-weight:400;color:var(--soft);font-size:.86rem}
 .find a:hover span{color:var(--accent)}
 .note{font-size:.92rem;color:var(--soft);margin:0}
@@ -243,7 +244,6 @@ svg .frame{fill:none;stroke:var(--ink);stroke-width:1}
       <ul class="index">
         <li><a class="lbl" href="#vrp-learn">VRP-Learn</a><span class="dots"></span><span class="ds">Now available</span></li>
         <li><a class="lbl" href="#forecast-studio">Forecast Studio</a><span class="dots"></span><span class="ds">Now available</span></li>
-        <li><a class="lbl" href="#software">In development</a><span class="dots"></span><span class="ds">LRP variants</span></li>
         <li><a class="lbl" href="#research">Research</a><span class="dots"></span><span class="ds">Selected articles</span></li>
         <li><a class="lbl" href="#publications">Publications</a><span class="dots"></span><span class="ds">Complete list</span></li>
         <li><a class="lbl" href="#contact">Contact</a><span class="dots"></span><span class="ds">Mail &amp; profiles</span></li>
