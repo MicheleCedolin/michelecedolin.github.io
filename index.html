@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Michele Cedolin · Industrial Engineering, Routing &amp; Forecasting</title>
-<meta name="description" content="Academic home page of Michele Cedolin, Assistant Professor of Industrial Engineering. Forecast Studio, a forecasting application for Windows and the browser; solvers for vehicle routing and location-routing problems (in development); publications.">
+<meta name="description" content="Academic home page of Michele Cedolin, Assistant Professor of Industrial Engineering. Forecast Studio, a forecasting application for Windows and the browser; solvers for vehicle routing and location-routing problems; publications.">
 <link rel="canonical" href="https://michelecedolin.com/">
 <link rel="preload" as="font" type="font/woff2" crossorigin href="fonts/libre-baskerville-latin-700-normal.woff2">
 <link rel="preload" as="font" type="font/woff2" crossorigin href="fonts/tinos-latin-400-normal.woff2">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Michele Cedolin · Industrial Engineering">
-<meta property="og:description" content="Forecast Studio for Windows and the browser, solvers for vehicle routing and location-routing problems (in development), and research on forecasting, supply chains and decision analysis.">
+<meta property="og:description" content="Forecast Studio for Windows and the browser, solvers for vehicle routing and location-routing problems, and research on forecasting, supply chains and decision analysis.">
 <meta property="og:url" content="https://michelecedolin.com/">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Person","name":"Michele Cedolin","jobTitle":"Assistant Professor of Industrial Engineering",
@@ -222,7 +222,7 @@ svg .frame{fill:none;stroke:var(--ink);stroke-width:1}
   <p class="tag"><b>Assistant Professor of Industrial Engineering</b> &middot; American University of the Middle East</p>
 </header>
 <nav class="navstrip" aria-label="Sections">
-  <a href="#vrp-learn">VRP-Learn</a><a href="#forecast-studio">Forecast Studio</a><a href="#software">In development</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#contact">Contact</a>
+  <a href="#vrp-learn">VRP-Learn</a><a href="#forecast-studio">Forecast Studio</a><a href="#llrp-solver">LLRP Solver</a><a href="#clrp-solver">CLRP Solver</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#contact">Contact</a>
 </nav>
 
 <div class="front">
@@ -233,8 +233,8 @@ svg .frame{fill:none;stroke:var(--ink);stroke-width:1}
     <p class="byline">By Michele Cedolin</p>
     <div class="story">
       <p>Industrial engineering is full of problems that are easy to state and hard to solve: where to open a facility, which vehicle should serve which customer, how much stock to hold, how to forecast next month&rsquo;s demand, and which supplier or alternative is best. The methods for answering these questions exist, but they often stay inside papers, spreadsheets and code that only specialists can use.</p>
-      <p>My mission is to change that. I turn these methods into clear interfaces and applications that students can learn from and practitioners can use: load your data, choose a method and see the result, with nothing to install. Forecast Studio and VRP-Learn, a vehicle routing solver and learning guide, are the first of these tools and are already available.</p>
-      <p>More are on the way: solvers for location-routing problems, and later tools for supply chain analysis, data envelopment analysis and multi-criteria decision-making. Each one follows the same principle: make the method clear enough that anyone can use it, check it and build on it.</p>
+      <p>My mission is to change that. I turn these methods into clear interfaces and applications that students can learn from and practitioners can use: load your data, choose a method and see the result, with nothing to install. Forecast Studio, VRP-Learn, a vehicle routing solver and learning guide, and the LLRP and CLRP solvers for location-routing problems are already available.</p>
+      <p>More are on the way: tools for supply chain analysis, data envelopment analysis and multi-criteria decision-making. Each one follows the same principle: make the method clear enough that anyone can use it, check it and build on it.</p>
     </div>
   </article>
 
@@ -244,6 +244,8 @@ svg .frame{fill:none;stroke:var(--ink);stroke-width:1}
       <ul class="index">
         <li><a class="lbl" href="#vrp-learn">VRP-Learn</a><span class="dots"></span><span class="ds">Now available</span></li>
         <li><a class="lbl" href="#forecast-studio">Forecast Studio</a><span class="dots"></span><span class="ds">Now available</span></li>
+        <li><a class="lbl" href="#llrp-solver">LLRP Solver</a><span class="dots"></span><span class="ds">Now available</span></li>
+        <li><a class="lbl" href="#clrp-solver">CLRP Solver</a><span class="dots"></span><span class="ds">Now available</span></li>
         <li><a class="lbl" href="#research">Research</a><span class="dots"></span><span class="ds">Selected articles</span></li>
         <li><a class="lbl" href="#publications">Publications</a><span class="dots"></span><span class="ds">Complete list</span></li>
         <li><a class="lbl" href="#contact">Contact</a><span class="dots"></span><span class="ds">Mail &amp; profiles</span></li>
@@ -313,16 +315,37 @@ svg .frame{fill:none;stroke:var(--ink);stroke-width:1}
   </article>
 </div>
 
-<div class="sechead" id="software"><h2>In Development</h2><p>Next on the solver desk</p></div>
-<div class="release">
+<div class="release app" id="llrp-solver">
   <figure>
-    <div class="figbox"><svg class="fig wide" viewBox="0 16 320 160" role="img" aria-label="Capacitated location-routing: five candidate facilities, two opened, with routes serving seventeen customers." xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet"><g class="grid"><line x1="32" y1="0" x2="32" y2="200"/><line x1="64" y1="0" x2="64" y2="200"/><line x1="96" y1="0" x2="96" y2="200"/><line x1="128" y1="0" x2="128" y2="200"/><line x1="160" y1="0" x2="160" y2="200"/><line x1="192" y1="0" x2="192" y2="200"/><line x1="224" y1="0" x2="224" y2="200"/><line x1="256" y1="0" x2="256" y2="200"/><line x1="288" y1="0" x2="288" y2="200"/><line x1="0" y1="32" x2="320" y2="32"/><line x1="0" y1="64" x2="320" y2="64"/><line x1="0" y1="96" x2="320" y2="96"/><line x1="0" y1="128" x2="320" y2="128"/><line x1="0" y1="160" x2="320" y2="160"/><line x1="0" y1="192" x2="320" y2="192"/></g><path class="route" stroke-width="1.6" d="M70.0,62.0 L23.7,54.7 L60.8,30.4 L121.1,46.6 L192.9,40.3 L151.3,59.5 L70.0,62.0"/><path class="route" stroke-width="1.6" stroke-dasharray="8 4" d="M70.0,62.0 L104.4,116.5 L98.3,166.6 L20.5,159.4 L20.9,128.5 L28.1,94.5 L70.0,62.0"/><path class="route" stroke-width="1.6" stroke-dasharray="2 4" d="M258.0,150.0 L194.4,138.7 L249.2,96.9 L270.2,67.8 L293.0,23.7 L258.0,150.0"/><path class="route" stroke-width="1.6" stroke-dasharray="11 3 2 3" d="M258.0,150.0 L284.1,123.8 L295.1,159.6 L227.2,167.6 L258.0,150.0"/><circle class="cust" cx="194.4" cy="138.7" r="3.2"/><circle class="cust" cx="227.2" cy="167.6" r="3.2"/><circle class="cust" cx="28.1" cy="94.5" r="3.2"/><circle class="cust" cx="284.1" cy="123.8" r="3.2"/><circle class="cust" cx="151.3" cy="59.5" r="3.2"/><circle class="cust" cx="23.7" cy="54.7" r="3.2"/><circle class="cust" cx="98.3" cy="166.6" r="3.2"/><circle class="cust" cx="192.9" cy="40.3" r="3.2"/><circle class="cust" cx="20.5" cy="159.4" r="3.2"/><circle class="cust" cx="295.1" cy="159.6" r="3.2"/><circle class="cust" cx="270.2" cy="67.8" r="3.2"/><circle class="cust" cx="121.1" cy="46.6" r="3.2"/><circle class="cust" cx="60.8" cy="30.4" r="3.2"/><circle class="cust" cx="104.4" cy="116.5" r="3.2"/><circle class="cust" cx="20.9" cy="128.5" r="3.2"/><circle class="cust" cx="249.2" cy="96.9" r="3.2"/><circle class="cust" cx="293.0" cy="23.7" r="3.2"/><rect class="depot" x="61.5" y="53.5" width="17" height="17"/><text class="dlabel" x="70.0" y="66.0" text-anchor="middle">F</text><rect class="depot-closed" x="241.5" y="39.5" width="17" height="17"/><text class="dlabel-closed" x="250.0" y="52.0" text-anchor="middle">F</text><rect class="depot-closed" x="151.5" y="95.5" width="17" height="17"/><text class="dlabel-closed" x="160.0" y="108.0" text-anchor="middle">F</text><rect class="depot-closed" x="51.5" y="147.5" width="17" height="17"/><text class="dlabel-closed" x="60.0" y="160.0" text-anchor="middle">F</text><rect class="depot" x="249.5" y="141.5" width="17" height="17"/><text class="dlabel" x="258.0" y="154.0" text-anchor="middle">F</text></svg></div>
+    <div class="figbox"><svg class="fig wide" viewBox="0 16 320 160" role="img" aria-label="Latency location-routing: five candidate depots, two opened, with open routes that end at the last customer." xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet"><g class="grid"><line x1="32" y1="0" x2="32" y2="200"/><line x1="64" y1="0" x2="64" y2="200"/><line x1="96" y1="0" x2="96" y2="200"/><line x1="128" y1="0" x2="128" y2="200"/><line x1="160" y1="0" x2="160" y2="200"/><line x1="192" y1="0" x2="192" y2="200"/><line x1="224" y1="0" x2="224" y2="200"/><line x1="256" y1="0" x2="256" y2="200"/><line x1="288" y1="0" x2="288" y2="200"/><line x1="0" y1="32" x2="320" y2="32"/><line x1="0" y1="64" x2="320" y2="64"/><line x1="0" y1="96" x2="320" y2="96"/><line x1="0" y1="128" x2="320" y2="128"/><line x1="0" y1="160" x2="320" y2="160"/><line x1="0" y1="192" x2="320" y2="192"/></g><path class="route" stroke-width="1.6" d="M70.0,62.0 L23.7,54.7 L60.8,30.4 L121.1,46.6 L192.9,40.3 L151.3,59.5"/><path class="route" stroke-width="1.6" stroke-dasharray="8 4" d="M70.0,62.0 L104.4,116.5 L98.3,166.6 L20.5,159.4 L20.9,128.5 L28.1,94.5"/><path class="route" stroke-width="1.6" stroke-dasharray="2 4" d="M258.0,150.0 L194.4,138.7 L249.2,96.9 L270.2,67.8 L293.0,23.7"/><path class="route" stroke-width="1.6" stroke-dasharray="11 3 2 3" d="M258.0,150.0 L284.1,123.8 L295.1,159.6 L227.2,167.6"/><circle class="cust" cx="194.4" cy="138.7" r="3.2"/><circle class="cust" cx="227.2" cy="167.6" r="3.2"/><circle class="cust" cx="28.1" cy="94.5" r="3.2"/><circle class="cust" cx="284.1" cy="123.8" r="3.2"/><circle class="cust" cx="151.3" cy="59.5" r="3.2"/><circle class="cust" cx="23.7" cy="54.7" r="3.2"/><circle class="cust" cx="98.3" cy="166.6" r="3.2"/><circle class="cust" cx="192.9" cy="40.3" r="3.2"/><circle class="cust" cx="20.5" cy="159.4" r="3.2"/><circle class="cust" cx="295.1" cy="159.6" r="3.2"/><circle class="cust" cx="270.2" cy="67.8" r="3.2"/><circle class="cust" cx="121.1" cy="46.6" r="3.2"/><circle class="cust" cx="60.8" cy="30.4" r="3.2"/><circle class="cust" cx="104.4" cy="116.5" r="3.2"/><circle class="cust" cx="20.9" cy="128.5" r="3.2"/><circle class="cust" cx="249.2" cy="96.9" r="3.2"/><circle class="cust" cx="293.0" cy="23.7" r="3.2"/><rect class="depot" x="61.5" y="53.5" width="17" height="17"/><text class="dlabel" x="70.0" y="66.0" text-anchor="middle">F</text><rect class="depot-closed" x="241.5" y="39.5" width="17" height="17"/><text class="dlabel-closed" x="250.0" y="52.0" text-anchor="middle">F</text><rect class="depot-closed" x="151.5" y="95.5" width="17" height="17"/><text class="dlabel-closed" x="160.0" y="108.0" text-anchor="middle">F</text><rect class="depot-closed" x="51.5" y="147.5" width="17" height="17"/><text class="dlabel-closed" x="60.0" y="160.0" text-anchor="middle">F</text><rect class="depot" x="249.5" y="141.5" width="17" height="17"/><text class="dlabel" x="258.0" y="154.0" text-anchor="middle">F</text></svg></div>
+    <figcaption>Two opened depots and open routes: a vehicle stops at its last customer, and every customer counts its own arrival time.</figcaption>
   </figure>
   <article class="copy">
-    <p class="kicker">Location-routing &middot; CLRP &middot; LLRP</p>
-    <h3>Location-Routing Variants</h3>
-    <p class="deck">Decide which depots to open and how to route vehicles from them, with capacities (CLRP) or with the total arrival time of all customers as the objective (LLRP).</p>
-    <div class="btns"><span class="go off" role="link" aria-disabled="true">In development</span></div>
+    <p class="kicker">Location-routing &middot; LLRP</p>
+    <h3>LLRP Solver</h3>
+    <p class="deck">Choose which depots to open and route vehicles from them so that the sum of customer arrival times is as small as possible, in the browser.</p>
+    <p class="note">Open source, with 19 metaheuristics, 76 benchmark instances with best known solutions, an exact solver for small instances and a Learn page.</p>
+    <div class="btns">
+      <a class="go solid" data-goatcounter-click="app-llrp-web" data-goatcounter-title="LLRP Solver, browser" href="LLRP/">Open in the browser</a><a class="go" data-goatcounter-click="app-llrp-github" href="https://github.com/MicheleCedolin/LLRP">GitHub</a>
+    </div>
+    <p class="cite-line">Cite as: M. Cedolin, <em>LLRP Solver: latency location-routing heuristics in the browser</em> [web application], 2026, <a data-goatcounter-click="app-llrp-github-cite" href="https://github.com/MicheleCedolin/LLRP">github.com/MicheleCedolin/LLRP</a>.</p>
+  </article>
+</div>
+
+<div class="release app" id="clrp-solver">
+  <figure>
+    <div class="figbox"><svg class="fig wide" viewBox="0 16 320 160" role="img" aria-label="Capacitated location-routing: five candidate facilities, two opened, with routes serving seventeen customers." xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet"><g class="grid"><line x1="32" y1="0" x2="32" y2="200"/><line x1="64" y1="0" x2="64" y2="200"/><line x1="96" y1="0" x2="96" y2="200"/><line x1="128" y1="0" x2="128" y2="200"/><line x1="160" y1="0" x2="160" y2="200"/><line x1="192" y1="0" x2="192" y2="200"/><line x1="224" y1="0" x2="224" y2="200"/><line x1="256" y1="0" x2="256" y2="200"/><line x1="288" y1="0" x2="288" y2="200"/><line x1="0" y1="32" x2="320" y2="32"/><line x1="0" y1="64" x2="320" y2="64"/><line x1="0" y1="96" x2="320" y2="96"/><line x1="0" y1="128" x2="320" y2="128"/><line x1="0" y1="160" x2="320" y2="160"/><line x1="0" y1="192" x2="320" y2="192"/></g><path class="route" stroke-width="1.6" d="M70.0,62.0 L23.7,54.7 L60.8,30.4 L121.1,46.6 L192.9,40.3 L151.3,59.5 L70.0,62.0"/><path class="route" stroke-width="1.6" stroke-dasharray="8 4" d="M70.0,62.0 L104.4,116.5 L98.3,166.6 L20.5,159.4 L20.9,128.5 L28.1,94.5 L70.0,62.0"/><path class="route" stroke-width="1.6" stroke-dasharray="2 4" d="M258.0,150.0 L194.4,138.7 L249.2,96.9 L270.2,67.8 L293.0,23.7 L258.0,150.0"/><path class="route" stroke-width="1.6" stroke-dasharray="11 3 2 3" d="M258.0,150.0 L284.1,123.8 L295.1,159.6 L227.2,167.6 L258.0,150.0"/><circle class="cust" cx="194.4" cy="138.7" r="3.2"/><circle class="cust" cx="227.2" cy="167.6" r="3.2"/><circle class="cust" cx="28.1" cy="94.5" r="3.2"/><circle class="cust" cx="284.1" cy="123.8" r="3.2"/><circle class="cust" cx="151.3" cy="59.5" r="3.2"/><circle class="cust" cx="23.7" cy="54.7" r="3.2"/><circle class="cust" cx="98.3" cy="166.6" r="3.2"/><circle class="cust" cx="192.9" cy="40.3" r="3.2"/><circle class="cust" cx="20.5" cy="159.4" r="3.2"/><circle class="cust" cx="295.1" cy="159.6" r="3.2"/><circle class="cust" cx="270.2" cy="67.8" r="3.2"/><circle class="cust" cx="121.1" cy="46.6" r="3.2"/><circle class="cust" cx="60.8" cy="30.4" r="3.2"/><circle class="cust" cx="104.4" cy="116.5" r="3.2"/><circle class="cust" cx="20.9" cy="128.5" r="3.2"/><circle class="cust" cx="249.2" cy="96.9" r="3.2"/><circle class="cust" cx="293.0" cy="23.7" r="3.2"/><rect class="depot" x="61.5" y="53.5" width="17" height="17"/><text class="dlabel" x="70.0" y="66.0" text-anchor="middle">F</text><rect class="depot-closed" x="241.5" y="39.5" width="17" height="17"/><text class="dlabel-closed" x="250.0" y="52.0" text-anchor="middle">F</text><rect class="depot-closed" x="151.5" y="95.5" width="17" height="17"/><text class="dlabel-closed" x="160.0" y="108.0" text-anchor="middle">F</text><rect class="depot-closed" x="51.5" y="147.5" width="17" height="17"/><text class="dlabel-closed" x="60.0" y="160.0" text-anchor="middle">F</text><rect class="depot" x="249.5" y="141.5" width="17" height="17"/><text class="dlabel" x="258.0" y="154.0" text-anchor="middle">F</text></svg></div>
+    <figcaption>Five candidate depots, two opened, and closed routes that start and end at a depot.</figcaption>
+  </figure>
+  <article class="copy">
+    <p class="kicker">Location-routing &middot; CLRP</p>
+    <h3>CLRP Solver</h3>
+    <p class="deck">Decide which capacitated depots to open and how to route vehicles from them at the lowest total cost, in the browser.</p>
+    <p class="note">Open source, with 18 heuristics, 18 local-search operators, 79 benchmark instances (P, B, T), an exact solver for small instances and a Learn page.</p>
+    <div class="btns">
+      <a class="go solid" data-goatcounter-click="app-clrp-web" data-goatcounter-title="CLRP Solver, browser" href="CLRP/">Open in the browser</a><a class="go" data-goatcounter-click="app-clrp-github" href="https://github.com/MicheleCedolin/CLRP">GitHub</a>
+    </div>
+    <p class="cite-line">Cite as: M. Cedolin, <em>CLRP Solver: capacitated location-routing heuristics in the browser</em> [web application], 2026, <a data-goatcounter-click="app-clrp-github-cite" href="https://github.com/MicheleCedolin/CLRP">github.com/MicheleCedolin/CLRP</a>.</p>
   </article>
 </div>
 
